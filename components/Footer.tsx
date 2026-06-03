@@ -9,7 +9,7 @@ export default function Footer() {
 
           {/* Col 1 — Brand */}
           <div>
-            <Image src="/logo.png" alt="ShoeMate Orthotic Clinic" width={160} height={46} style={{ height: "40px", width: "auto", marginBottom: "1rem", filter: "brightness(0) invert(1)" }} />
+            <Image src="/logo2.png" alt="ShoeMate Orthotic Clinic" width={160} height={46} style={{ height: "40px", width: "auto", marginBottom: "1rem", filter: "brightness(0) invert(1)" }} />
             <div style={{ width: "40px", height: "3px", backgroundColor: "#E63329", marginBottom: "1rem" }} />
             <p style={{ fontSize: "0.88rem", lineHeight: 1.7, color: "#aaa", maxWidth: "280px" }}>
               45 years of custom orthotic expertise. We analyze, we assess, we suggest — improving the quality of your life, one step at a time.
