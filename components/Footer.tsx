@@ -9,42 +9,49 @@ export default function Footer() {
 
           {/* Col 1 — Brand */}
           <div>
-            <Image src="/logo2.png" alt="ShoeMate Orthotic Clinic" width={160} height={46} style={{ height: "40px", width: "auto", marginBottom: "1rem", filter: "brightness(0) invert(1)" }} />
+            <Image src="/logo2.png" alt="ShoeMate Orthotic Clinic" width={160} height={46}
+              style={{ height: "40px", width: "auto", marginBottom: "1rem", filter: "brightness(0) invert(1)" }} />
             <div style={{ width: "40px", height: "3px", backgroundColor: "#E63329", marginBottom: "1rem" }} />
             <p style={{ fontSize: "0.88rem", lineHeight: 1.7, color: "#aaa", maxWidth: "280px" }}>
               45 years of custom orthotic expertise. We analyze, we assess, we suggest — improving the quality of your life, one step at a time.
             </p>
             <div style={{ marginTop: "1.25rem", display: "flex", flexWrap: "wrap", gap: "1rem" }}>
-              <a href="tel:+14032592474" style={{ color: "#E63329", textDecoration: "none", fontSize: "0.88rem", display: "flex", alignItems: "center", gap: "6px" }}><PhoneIcon /> +1 403 259 2474</a>
-              <a href="mailto:cbcfoot@live.ca" style={{ color: "#E63329", textDecoration: "none", fontSize: "0.88rem", display: "flex", alignItems: "center", gap: "6px" }}><MailIcon /> cbcfoot@live.ca</a>
+              <a href="tel:+14032592474" style={{ color: "#E63329", textDecoration: "none", fontSize: "0.88rem", display: "flex", alignItems: "center", gap: "6px" }}>
+                <PhoneIcon /> +1 403 259 2474
+              </a>
+              <a href="mailto:cbcfoot@live.ca" style={{ color: "#E63329", textDecoration: "none", fontSize: "0.88rem", display: "flex", alignItems: "center", gap: "6px" }}>
+                <MailIcon /> cbcfoot@live.ca
+              </a>
             </div>
           </div>
 
-          {/* Col 2 — Quick Links */}
-          <div>
-            <h4 style={{ color: "#fff", textTransform: "uppercase", letterSpacing: "0.1em", fontSize: "0.8rem", marginBottom: "0.8rem" }}>Quick Links</h4>
-            <div style={{ width: "32px", height: "3px", backgroundColor: "#E63329", marginBottom: "1rem" }} />
-            {[{href:"/",label:"Home"},{href:"/about",label:"About Lance"},{href:"/services",label:"Our Services"},{href:"/why-us",label:"Why Choose CBC"},{href:"/contact",label:"Contact Us"}].map(l=>(
-              <Link key={l.href} href={l.href} style={{ display:"block", color:"#aaa", textDecoration:"none", padding:"0.32rem 0", fontSize:"0.88rem" }}>→ {l.label}</Link>
-            ))}
-          </div>
-
-          {/* Col 3 — Services */}
+          {/* Col 2 — Services */}
           <div>
             <h4 style={{ color: "#fff", textTransform: "uppercase", letterSpacing: "0.1em", fontSize: "0.8rem", marginBottom: "0.8rem" }}>Services</h4>
             <div style={{ width: "32px", height: "3px", backgroundColor: "#E63329", marginBottom: "1rem" }} />
-            {["Custom Orthotics","Free Foot Assessment","Free Back Assessment","Walking Analysis","Lifetime Warranty","Free Shoe Horn"].map(s=>(
-              <div key={s} style={{ display:"flex", alignItems:"flex-start", gap:"7px", padding:"0.32rem 0", fontSize:"0.88rem", color:"#aaa" }}>
+            {["Custom Orthotics", "Free Foot Assessment", "Free Back Assessment", "Walking Analysis", "Lifetime Warranty", "Free Shoe Horn"].map(s => (
+              <div key={s} style={{ display: "flex", alignItems: "flex-start", gap: "7px", padding: "0.32rem 0", fontSize: "0.88rem", color: "#aaa" }}>
                 <CheckIcon /> {s}
               </div>
             ))}
           </div>
 
+          {/* Col 3 — Quick Links */}
+          <div>
+            <h4 style={{ color: "#fff", textTransform: "uppercase", letterSpacing: "0.1em", fontSize: "0.8rem", marginBottom: "0.8rem" }}>Quick Links</h4>
+            <div style={{ width: "32px", height: "3px", backgroundColor: "#E63329", marginBottom: "1rem" }} />
+            {[{href:"/",label:"Home"},{href:"/about",label:"About Lance"},{href:"/services",label:"Our Services"},{href:"/why-us",label:"Why Choose CBC"},{href:"/contact",label:"Contact Us"}].map(l => (
+              <Link key={l.href} href={l.href} style={{ display: "block", color: "#aaa", textDecoration: "none", padding: "0.32rem 0", fontSize: "0.88rem" }}>
+                → {l.label}
+              </Link>
+            ))}
+          </div>
+
           {/* Col 4 — CTA */}
           <div>
-            <p style={{ color:"#fff", fontWeight:700, fontSize:"1rem", marginBottom:"0.4rem" }}>Ready to walk better?</p>
-            <p style={{ color:"#aaa", fontSize:"0.88rem", marginBottom:"1.25rem" }}>Free assessment — no obligations.</p>
-            <Link href="/contact" className="btn-primary" style={{ fontSize:"0.82rem", padding:"0.75rem 1.25rem", width:"100%", justifyContent:"center" }}>
+            <p style={{ color: "#fff", fontWeight: 700, fontSize: "1rem", marginBottom: "0.4rem" }}>Ready to walk better?</p>
+            <p style={{ color: "#aaa", fontSize: "0.88rem", marginBottom: "1.25rem" }}>Free assessment — no obligations.</p>
+            <Link href="/contact" className="btn-primary" style={{ fontSize: "0.82rem", padding: "0.75rem 1.25rem", display: "block", textAlign: "center" }}>
               Book Free Assessment
             </Link>
           </div>
@@ -52,14 +59,39 @@ export default function Footer() {
         </div>
       </div>
 
-      <div style={{ borderTop:"1px solid rgba(255,255,255,0.07)", padding:"1.25rem 2rem", textAlign:"center", fontSize:"0.8rem", color:"#555" }}>
+      <div style={{ borderTop: "1px solid rgba(255,255,255,0.07)", padding: "1.25rem 2rem", textAlign: "center", fontSize: "0.8rem", color: "#555" }}>
         <p>© {new Date().getFullYear()} ShoeMate Orthotic Clinic · CBC Foot Products Ltd. · Calgary, AB · Lance Collins</p>
-        <p style={{ marginTop:"4px", fontSize:"0.75rem" }}>We analyze, we suggest — we do not diagnose or prescribe.</p>
+        <p style={{ marginTop: "4px", fontSize: "0.75rem" }}>We analyze, we suggest — we do not diagnose or prescribe.</p>
       </div>
 
       <style>{`
-        .footer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-        @media (min-width: 900px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 3rem; } }
+        /* Mobile: ek ke neeche ek */
+        .footer-grid {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 2.5rem;
+        }
+
+        /* Tablet: 2x2 */
+        @media (min-width: 600px) {
+          .footer-grid {
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+          }
+        }
+
+        /* Desktop: 4 columns ek row */
+        @media (min-width: 900px) {
+          .footer-grid {
+            grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+            gap: 3rem;
+          }
+        }
+
+        .footer-grid a:hover {
+          color: #E63329 !important;
+          transition: color 0.2s ease;
+        }
       `}</style>
     </footer>
   );
