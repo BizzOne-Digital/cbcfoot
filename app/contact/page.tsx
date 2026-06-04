@@ -20,7 +20,7 @@ export default function ContactPage() {
           {/* 3 Contact Cards */}
           <div style={{ display:"grid", gridTemplateColumns:"repeat(3, 1fr)", gap:"2px", marginBottom:"48px" }}>
 
-            {/* Phone */}
+            {/* Phone (Landline) */}
             <a href="tel:+14032592474" style={{
               background:"#fff", padding:"48px 36px", textDecoration:"none",
               borderTop:"4px solid #1B2A6B", display:"flex", flexDirection:"column",
@@ -62,25 +62,26 @@ export default function ContactPage() {
               </div>
             </a>
 
-            {/* Location */}
-            <div style={{
-              background:"#fff", padding:"48px 36px",
-              borderTop:"4px solid #6B7280", display:"flex", flexDirection:"column",
+            {/* Text / Mobile */}
+            <a href="sms:+15879991944" style={{
+              background:"#fff", padding:"48px 36px", textDecoration:"none",
+              borderTop:"4px solid #16A34A", display:"flex", flexDirection:"column",
               alignItems:"center", textAlign:"center", gap:"20px",
-              border:"1px solid #DDE3F0",
+              border:"1px solid #DDE3F0", transition:"background 0.25s",
             }}>
-              <div style={{ width:"64px", height:"64px", background:"#EDF0F8", borderRadius:"50%", display:"flex", alignItems:"center", justifyContent:"center" }}>
-                <LocationIcon />
+              <div style={{ width:"64px", height:"64px", background:"#16A34A", borderRadius:"50%", display:"flex", alignItems:"center", justifyContent:"center" }}>
+                <TextIcon />
               </div>
               <div>
-                <div style={{ fontWeight:700, fontSize:"11px", letterSpacing:"0.25em", textTransform:"uppercase", color:"#6B7280", marginBottom:"10px" }}>Location</div>
-                <div style={{ fontSize:"22px", fontWeight:700, color:"#1B2A6B", marginBottom:"8px" }}>Calgary, Alberta</div>
-                <p style={{ fontSize:"13px", color:"#6B7280", lineHeight:1.6 }}>Serving the Calgary area. Visit us for your free foot & back assessment.</p>
+                <div style={{ fontWeight:700, fontSize:"11px", letterSpacing:"0.25em", textTransform:"uppercase", color:"#16A34A", marginBottom:"10px" }}>Text / Mobile</div>
+                <div style={{ fontSize:"22px", fontWeight:700, color:"#1B2A6B", marginBottom:"8px" }}>+1 587 999 1944</div>
+                <p style={{ fontSize:"13px", color:"#6B7280", lineHeight:1.6 }}>Prefer texting? Send Lance a quick message directly to his mobile.</p>
               </div>
-              <div style={{ display:"flex", alignItems:"center", gap:"6px", color:"#6B7280", fontSize:"12px", fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", marginTop:"auto" }}>
-                Canada
+              <div style={{ display:"flex", alignItems:"center", gap:"6px", color:"#16A34A", fontSize:"12px", fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", marginTop:"auto" }}>
+                Text Now
+                <svg width="14" height="8" viewBox="0 0 16 10"><path d="M0 5h14M10 1l4 4-4 4" stroke="#16A34A" strokeWidth="1.5" fill="none" strokeLinecap="round"/></svg>
               </div>
-            </div>
+            </a>
           </div>
 
           {/* Bottom info strip */}
@@ -126,11 +127,12 @@ function MailIcon() {
   );
 }
 
-function LocationIcon() {
+function TextIcon() {
   return (
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1B2A6B" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-      <circle cx="12" cy="10" r="3"/>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      <line x1="8" y1="8" x2="16" y2="8"/>
+      <line x1="8" y1="12" x2="13" y2="12"/>
     </svg>
   );
 }

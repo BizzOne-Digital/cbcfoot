@@ -60,7 +60,7 @@ export default function Footer() {
       </div>
 
       <div style={{ borderTop: "1px solid rgba(255,255,255,0.07)", padding: "1.25rem 2rem", textAlign: "center", fontSize: "0.8rem", color: "#555" }}>
-        <p>© {new Date().getFullYear()} ShoeMate Orthotic Clinic · CBC Foot Products Ltd. · Calgary, AB · Lance Collins</p>
+        <p>© {new Date().getFullYear()} ShoeMate Orthotic Clinic · CBC Foot Products Ltd. · Calgary, AB · Lance Colins</p>
         <p style={{ marginTop: "4px", fontSize: "0.75rem" }}>We analyze, we suggest — we do not diagnose or prescribe.</p>
       </div>
 

@@ -16,7 +16,7 @@ export default function WhyUsPage() {
       <section className="section" style={{ backgroundColor:"#F5F7FC" }}>
         <div className="container">
           {[
-            { title:"45 Years of Proven Experience", stat:"1979", statLabel:"Year Founded", desc:"Lance Collins designed his orthotic system in 1979. In four and a half decades, he has refined every aspect of the process. One expert, one mission, proven across generations of clients." },
+            { title:"45 Years of Proven Experience", stat:"1979", statLabel:"Year Founded", desc:"Lance Colins designed his orthotic system in 1979. In four and a half decades, he has refined every aspect of the process. One expert, one mission, proven across generations of clients." },
             { title:"Custom Made in ~30 Minutes",    stat:"~30 min", statLabel:"Turnaround", desc:"No sending molds away. No waiting weeks. Your orthotics are built right in front of you — by Lance — in approximately 30 minutes. Walk in with foot pain and walk out with a solution." },
             { title:"Lifetime Warranty on Everything", stat:"Lifetime", statLabel:"Warranty", desc:"We stand behind our work for life. Product warranty. Service warranty. If something isn't right, we make it right. No asterisks, no expiry dates." },
             { title:"Free Assessment — No Obligations", stat:"$0", statLabel:"Assessment Cost", desc:"Both your foot and back assessments are completely free. No pressure to buy, no time limits, and no cost if you just want an honest opinion about your feet." },

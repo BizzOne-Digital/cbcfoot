@@ -2,7 +2,7 @@
 
 ## Pages
 - `/` — Home page (hero, services overview, about Lance, how it works, testimonials, CTA)
-- `/about` — About Lance Collins and the CBC philosophy
+- `/about` — About Lance Colins and the CBC philosophy
 - `/services` — Full services list with pricing
 - `/why-us` — Why choose CBC (differentiators + comparison table)
 - `/contact` — Contact page with form + contact details
@@ -64,7 +64,7 @@ Deploy on Vercel (recommended):
 
 ## Contact
 CBC Foot Products Ltd.  
-Lance Collins  
+Lance Colins  
 +1 403 259 2474  
 cbcfoot@live.ca  
 Calgary, Alberta, Canada

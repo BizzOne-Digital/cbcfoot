@@ -21,7 +21,7 @@ export default function HomePage() {
                 Custom Orthotics<br /><span style={{ color:"#E63329" }}>That Change Lives</span>
               </h1>
               <p style={{ fontSize:"clamp(0.95rem,2vw,1.1rem)", color:"rgba(255,255,255,0.82)", lineHeight:1.8, marginBottom:"1.75rem", maxWidth:"520px" }}>
-                Handcrafted while you wait — in just 30 minutes. Free foot &amp; back assessment. Lifetime warranty. Lance Collins has been transforming lives since 1979.
+                Handcrafted while you wait — in just 30 minutes. Free foot &amp; back assessment. Lifetime warranty. Lance Colins has been transforming lives since 1979.
               </p>
               <div style={{ display:"flex", gap:"0.75rem", flexWrap:"wrap", marginBottom:"2.5rem" }}>
                 <Link href="/contact" className="btn-primary">Book Free Assessment <ArrowIcon /></Link>
@@ -115,7 +115,7 @@ export default function HomePage() {
           <div className="lance-section-grid" style={{ display:"grid", gridTemplateColumns:"1fr", gap:"2.5rem", alignItems:"center" }}>
             <div>
               <p style={{ color:"#E63329", fontWeight:700, letterSpacing:"0.15em", textTransform:"uppercase", fontSize:"0.82rem", marginBottom:"0.5rem" }}>Meet the Expert</p>
-              <h2 style={{ fontFamily:"var(--font-playfair)", fontSize:"clamp(2rem,4vw,3.2rem)", fontWeight:700, color:"#fff", lineHeight:1.15, marginBottom:"0.4rem" }}>Lance Collins</h2>
+              <h2 style={{ fontFamily:"var(--font-playfair)", fontSize:"clamp(2rem,4vw,3.2rem)", fontWeight:700, color:"#fff", lineHeight:1.15, marginBottom:"0.4rem" }}>Lance Colins</h2>
               <h2 style={{ fontFamily:"var(--font-playfair)", fontSize:"clamp(2rem,4vw,3.2rem)", fontWeight:700, color:"#E63329", lineHeight:1.15, marginBottom:"1.25rem", fontStyle:"italic" }}>45 Years, One Passion</h2>
               <div style={{ width:"48px", height:"3px", backgroundColor:"#E63329", marginBottom:"1.5rem" }} />
               <p style={{ color:"rgba(255,255,255,0.85)", lineHeight:1.85, marginBottom:"1.25rem", fontSize:"1rem" }}>

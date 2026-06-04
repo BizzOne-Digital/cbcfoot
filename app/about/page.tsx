@@ -1,5 +1,5 @@
 import Link from "next/link";
-export const metadata = { title: "About Lance Collins | ShoeMate Orthotic Clinic" };
+export const metadata = { title: "About Lance Colins | ShoeMate Orthotic Clinic" };
 
 export default function AboutPage() {
   return (
@@ -18,9 +18,9 @@ export default function AboutPage() {
           <div className="grid-2" style={{ alignItems:"center" }}>
             <div>
               <p className="section-label">The Founder</p>
-              <h2 className="section-title">Lance Collins</h2>
+              <h2 className="section-title">Lance Colins</h2>
               <div className="red-bar" />
-              <p className="section-subtitle" style={{ marginBottom:"1.25rem" }}>In 1979, Lance Collins started with a vision: that everyone deserves to walk without pain, and that custom orthotics should be accessible, fast, and built to last.</p>
+              <p className="section-subtitle" style={{ marginBottom:"1.25rem" }}>In 1979, Lance Colins started with a vision: that everyone deserves to walk without pain, and that custom orthotics should be accessible, fast, and built to last.</p>
               <p style={{ color:"#4B5563", lineHeight:1.8, marginBottom:"1.25rem", fontSize:"0.95rem" }}>&quot;I designed my system 45 years ago. It&apos;s quick and very effective. I&apos;ve been to a few rodeos in my lifetime and have many good ideas to help improve your health and your life.&quot;</p>
               <p style={{ color:"#4B5563", lineHeight:1.8, marginBottom:"2rem", fontSize:"0.95rem" }}>Lance works directly with every client — no assistants, no shortcuts. He does a complete standing and walking assessment, explains everything as he goes, and crafts your orthotics right in front of you. There are no time limits.</p>
               <Link href="/contact" className="btn-primary">Book a Free Assessment with Lance</Link>
@@ -29,7 +29,7 @@ export default function AboutPage() {
               <div style={{ width:"120px", height:"120px", borderRadius:"50%", backgroundColor:"rgba(230,51,41,0.2)", border:"4px solid #E63329", display:"flex", alignItems:"center", justifyContent:"center", margin:"0 auto 1.5rem" }}>
                 <PersonIcon />
               </div>
-              <h3 style={{ fontFamily:"var(--font-playfair)", color:"#fff", fontSize:"1.3rem", marginBottom:"0.4rem" }}>Lance Collins</h3>
+              <h3 style={{ fontFamily:"var(--font-playfair)", color:"#fff", fontSize:"1.3rem", marginBottom:"0.4rem" }}>Lance Colins</h3>
               <p style={{ color:"#E63329", fontSize:"0.82rem", fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase" }}>Founder &amp; Master Orthotist</p>
               <div style={{ borderTop:"1px solid rgba(255,255,255,0.1)", marginTop:"1.25rem", paddingTop:"1.25rem" }}>
                 <p style={{ color:"rgba(255,255,255,0.7)", fontStyle:"italic", fontSize:"0.92rem", lineHeight:1.7 }}>&quot;We do not diagnose — we analyze.<br />We do not prescribe — we suggest.&quot;</p>

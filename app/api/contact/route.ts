@@ -55,7 +55,7 @@ export async function POST(req: NextRequest) {
 
     // Auto-reply to the client
     const autoReplyOptions = {
-      from: `"Lance Collins — CBC Foot Products" <${process.env.EMAIL_USER}>`,
+      from: `"Lance Colins — CBC Foot Products" <${process.env.EMAIL_USER}>`,
       to: email,
       subject: "Thank you for contacting CBC Foot Products",
       html: `
@@ -72,7 +72,7 @@ export async function POST(req: NextRequest) {
               <a href="tel:+14032592474" style="color: #D4A017; font-size: 24px; font-weight: bold; text-decoration: none;">+1 403 259 2474</a>
             </div>
             <p style="color: #374151; line-height: 1.8;">As a reminder, your foot and back assessment is completely FREE — no time limits, no obligations.</p>
-            <p style="color: #374151; line-height: 1.8; margin-top: 20px;">— Lance Collins<br/><span style="color: #6b7280; font-size: 14px;">Founder, CBC Foot Products Ltd.</span></p>
+            <p style="color: #374151; line-height: 1.8; margin-top: 20px;">— Lance Colins<br/><span style="color: #6b7280; font-size: 14px;">Founder, CBC Foot Products Ltd.</span></p>
           </div>
           <div style="background-color: #1B4332; color: rgba(255,255,255,0.5); padding: 16px; text-align: center; font-size: 12px; border-radius: 0 0 8px 8px;">
             © CBC Foot Products Ltd. · Calgary, Alberta, Canada
